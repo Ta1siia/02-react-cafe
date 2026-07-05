@@ -32,7 +32,7 @@ export default function VoteOptions({
       </button>
       <button
         onClick={() => {
-          onReset();
+          onVote("bad");
         }}
         className={css.button}
       >
