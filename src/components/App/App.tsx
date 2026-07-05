@@ -20,8 +20,7 @@ function App() {
     : 0;
   const canReset = totalVotes > 0;
   return (
-    <>
-      <div className={css.app}></div>
+    <div className={css.app}>
       <CafeInfo />
       <VoteOptions
         onVote={handleVote}
@@ -37,7 +36,7 @@ function App() {
       ) : (
         <Notification />
       )}
-    </>
+    </div>
   );
 }
 
